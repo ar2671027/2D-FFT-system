@@ -1,0 +1,63 @@
+##### Written on 2026/06/17 17:12:33 ###############################
+
+
+##### INFO ##################################################
+
+Current device : 
+	PGL22G-6MBG324
+
+Top Module : 
+	Top
+
+Constraint File(s) : 
+	D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc
+
+##### SUMMARY ######################################################
+
+Found 0 error(s), 8 critical warning(s), 0 warning(s), out of 238 constraint(s)
+
+
+Inapplicable constraints(except overwritten constraints):
+********************************************
+
+define_attribute {p:seg_data[1]} {PAP_IO_LOC} {H13}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 53)] | Port seg_data[1] has been placed at location H13, whose type is share pin.
+
+define_attribute {p:seg_data[6]} {PAP_IO_LOC} {H14}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 93)] | Port seg_data[6] has been placed at location H14, whose type is share pin.
+
+define_attribute {p:led[7]} {PAP_IO_LOC} {A8}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 209)] | Port led[7] has been placed at location A8, whose type is share pin.
+
+define_attribute {p:led[6]} {PAP_IO_LOC} {C8}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 216)] | Port led[6] has been placed at location C8, whose type is share pin.
+
+define_attribute {p:led[5]} {PAP_IO_LOC} {D8}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 223)] | Port led[5] has been placed at location D8, whose type is share pin.
+
+define_attribute {p:led[4]} {PAP_IO_LOC} {E8}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 230)] | Port led[4] has been placed at location E8, whose type is share pin.
+
+define_attribute {p:uart_tx} {PAP_IO_LOC} {F11}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 267)] | Port uart_tx has been placed at location F11, whose type is share pin.
+
+define_attribute {p:uart_rx} {PAP_IO_LOC} {G11}
+	C: ConstraintEditor-2002: [D:/download/edge download/SME212-Project for explain/template_26S/source/Top.fdc(line number: 275)] | Port uart_rx has been placed at location G11, whose type is share pin.
+
+
+Constraints with issues:
+********************************************
+
+
+Issues without commands:
+********************************************
+
+
+Unconstrained ports:
+********************************************
+
+
+Constraints with matching wildcard expressions:
+********************************************
+
+
